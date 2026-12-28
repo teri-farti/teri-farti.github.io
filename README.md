@@ -2,6 +2,8 @@
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-2ea44f?style=flat&logo=githubpages&logoColor=white)](https://teri-farti.github.io/tf_game_page/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/teri-farti/tf_game_page)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white)
 ![Languages](https://img.shields.io/badge/RU%20%7C%20EN-0078D6?style=flat)
 ![Zero Dependencies](https://img.shields.io/badge/Zero%20Dependencies-239120?style=flat)
 
@@ -10,6 +12,10 @@ The tf_game website is the official project portfolio of the game studio **teri 
 The platform provides an overview of released products, titles currently in development, and includes a set of interactive interface components such as 3D card transformations, neon‑style visual effects, a dynamic background, and bilingual support (RU/EN).
 
 All interface elements are implemented using native web technologies without external frameworks or libraries.
+
+## Landing page
+
+[![Homepage linking to the project catalog](docs/screenshots/home.png)](https://teri-farti.github.io/)
 
 ---
 
